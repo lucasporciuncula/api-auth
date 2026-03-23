@@ -1,0 +1,105 @@
+GET http://localhost:3001/health
+
+###
+
+GET http://localhost:3001/users
+
+###
+
+POST http://localhost:3001/users
+Content-Type: application/json
+
+{
+    "name": "Kaio",
+    "email": "kaio@gmail.com",
+    "password": "kaio333"
+}
+
+###
+
+PUT http://localhost:3001/users/2
+Content-Type: application/json
+
+{
+    "name": "Miguel",
+    "email": "miguilito@gmail.com",
+    "password": "miguilito333"
+}
+
+###
+
+DELETE http://localhost:3001/users/2
+Content-Type: application/json
+
+###
+////////////////////////////////////////////////////
+
+//LOGIN
+
+POST http://localhost:3001/auth/login
+Content-Type: application/json
+
+{
+    "email": "lucas@gmail.com",
+    "password": "lucas333"
+}
+
+###
+
+POST http://localhost:3001/auth/login
+Content-Type: application/json
+
+{
+    "email": "kaio@gmail.com",
+    "password": "kaio333"
+}
+
+###
+
+GET http://localhost:3001/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoibHVjYXNAZ21haWwuY29tIiwiaWF0IjoxNzczODU0MTI1LCJleHAiOjE3NzM4NTc3MjV9.3wwRPqSxDK5ibOs8C1P6OJC6gYiIoOVYR7HtvigYzOE
+
+###
+
+GET http://localhost:3001/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoia2Fpb0BnbWFpbC5jb20iLCJpYXQiOjE3NzM4NjQ1MDMsImV4cCI6MTc3Mzg2ODEwM30.IP4PBmnyxSJqGo4mpnThjM75mWwcvH8H74cA1xBW9wM
+###
+
+////POST DO AUTOR 1////
+POST http://localhost:3001/posts
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoia2Fpb0BnbWFpbC5jb20iLCJpYXQiOjE3NzM4NTY0MjYsImV4cCI6MTc3Mzg2MDAyNn0.k6_9C7E9fCSRAG7GXDtntYfAhsgtxfWfvpLWW0p4aG4
+
+{
+    "title": "sim",
+    "content": "nunca"
+}
+
+###
+
+////POST DO AUTOR 2 ////
+POST http://localhost:3001/posts
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoia2Fpb0BnbWFpbC5jb20iLCJpYXQiOjE3NzM4NTY0MjYsImV4cCI6MTc3Mzg2MDAyNn0.k6_9C7E9fCSRAG7GXDtntYfAhsgtxfWfvpLWW0p4aG4
+
+{
+    "title": "kaio",
+    "content": "usuario2"
+}
+
+###
+
+PUT http://localhost:3001/posts/4
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoibHVjYXNAZ21haWwuY29tIiwiaWF0IjoxNzczODU0MTI1LCJleHAiOjE3NzM4NTc3MjV9.3wwRPqSxDK5ibOs8C1P6OJC6gYiIoOVYR7HtvigYzOE
+
+{
+    "title": "eiaxxxxx",
+    "content": "caracolxxxxx"
+}
+
+###
+
+DELETE http://localhost:3001/posts/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoibHVjYXNAZ21haWwuY29tIiwiaWF0IjoxNzczODU0MTI1LCJleHAiOjE3NzM4NTc3MjV9.3wwRPqSxDK5ibOs8C1P6OJC6gYiIoOVYR7HtvigYzOE
